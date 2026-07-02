@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paraguai Sem Fronteiras — O Guia Definitivo para Imigrar Legal e Fiscalmente</title>
+<meta name="description" content="Guia completo e atualizado (2026) para brasileiros que querem residência, empresa e 0% de imposto sobre renda estrangeira no Paraguai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#10233c;
+    --navy-deep:#0a1729;
+    --paper:#edeee5;
+    --paper-warm:#f4f4ec;
+    --ink:#1a2432;
+    --gold:#c19a2e;
+    --gold-light:#e0c877;
+    --green:#1f5c4e;
+    --red:#a63a2e;
+    --line:rgba(16,35,60,0.14);
+    --line-dark:rgba(237,238,229,0.16);
+    --shadow:0 20px 50px -20px rgba(10,23,41,0.35);
+    --radius:2px;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Inter', -apple-system, sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
+  .wrap-narrow{max-width:820px; margin:0 auto; padding:0 24px;}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- eyebrow / labels ---------- */
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{content:""; width:28px; height:1px; background:var(--gold);}
+
+  h1,h2,h3{font-family:var(--serif); font-weight:600; letter-spacing:-0.01em; color:var(--navy);}
+  .on-dark h1, .on-dark h2, .on-dark h3, .on-dark p, .on-dark .eyebrow{color:var(--paper-warm);}
+  .on-dark .eyebrow{color:var(--gold-light);}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:50;
+    background:rgba(10,23,41,0.94);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line-dark);
+  }
+  .topbar-inner{
+    max-width:1120px; margin:0 auto; padding:14px 24px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .brandmark{
+    font-family:var(--mono); font-size:12px; letter-spacing:.12em;
+    text-transform:uppercase; color:var(--paper-warm); display:flex; align-items:center; gap:10px;
+  }
+  .brandmark .dot{width:7px; height:7px; border-radius:50%; background:var(--gold);}
+  .btn{
+    font-family:var(--sans); font-weight:700; font-size:14.5px;
+    padding:12px 24px; border-radius:var(--radius); border:none; cursor:pointer;
+    display:inline-flex; align-items:center; gap:8px; text-decoration:none;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    letter-spacing:.01em;
+  }
+  .btn-gold{background:var(--gold); color:var(--navy-deep);}
+  .btn-gold:hover{background:var(--gold-light); transform:translateY(-2px); box-shadow:0 10px 24px -8px rgba(193,154,46,0.55);}
+  .btn-small{padding:9px 18px; font-size:13px;}
+  .btn-outline{background:transparent; border:1px solid var(--line-dark); color:var(--paper-warm);}
+  .btn-outline:hover{border-color:var(--gold-light); color:var(--gold-light);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:radial-gradient(1100px 600px at 78% -10%, rgba(193,154,46,0.16), transparent 60%), var(--navy-deep);
+    color:var(--paper-warm);
+    padding:76px 0 90px;
+    position:relative;
+    overflow:hidden;
+    border-bottom:1px solid var(--line-dark);
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(34px,4.6vw,54px); line-height:1.06; margin-bottom:22px; color:#fff;
+  }
+  .hero h1 em{font-style:italic; color:var(--gold-light);}
+  .hero p.lede{font-size:18px; color:rgba(237,238,229,0.82); max-width:520px; margin-bottom:34px;}
+  .hero-ctas{display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-bottom:38px;}
+  .hero-note{font-family:var(--mono); font-size:12.5px; color:rgba(237,238,229,0.55);}
+
+  .stat-row{display:flex; gap:34px; flex-wrap:wrap; border-top:1px solid var(--line-dark); padding-top:26px;}
+  .stat b{display:block; font-family:var(--serif); font-size:28px; color:var(--gold-light); line-height:1;}
+  .stat span{font-size:12.5px; color:rgba(237,238,229,0.6); font-family:var(--mono);}
+
+  /* seal / stamp — signature element */
+  .seal-wrap{display:flex; justify-content:center; position:relative;}
+  .seal{
+    width:100%; max-width:340px; aspect-ratio:1;
+    position:relative;
+  }
+  .seal svg{width:100%; height:100%;}
+  .seal-ring-text{animation:spin 26s linear infinite;}
+  @keyframes spin{from{transform:rotate(0deg);} to{transform:rotate(360deg);}}
+  @media (prefers-reduced-motion: reduce){.seal-ring-text{animation:none;}}
+
+  /* ---------- marquee strip ---------- */
+  .strip{
+    background:var(--navy); color:var(--gold-light);
+    font-family:var(--mono); font-size:12.5px; letter-spacing:.08em;
+    padding:12px 0; overflow:hidden; white-space:nowrap; border-bottom:1px solid var(--line-dark);
+  }
+  .strip-track{display:inline-flex; gap:48px; animation:marquee 32s linear infinite;}
+  @keyframes marquee{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+  @media (prefers-reduced-motion: reduce){.strip-track{animation:none;}}
+
+  /* ---------- section basics ---------- */
+  section{padding:96px 0;}
+  .section-head{max-width:640px; margin-bottom:56px;}
+  .section-head h2{font-size:clamp(28px,3.4vw,40px); line-height:1.12;}
+  .section-head p{font-size:17px; color:#3a4658; margin-top:14px;}
+
+  /* ---------- agitate ---------- */
+  .agitate{background:var(--paper-warm); border-bottom:1px solid var(--line);}
+  .agitate-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .agitate-card{background:var(--paper-warm); padding:34px 28px;}
+  .agitate-card .num{font-family:var(--mono); font-size:12px; color:var(--red); letter-spacing:.1em; margin-bottom:14px; display:block;}
+  .agitate-card h3{font-size:19px; margin-bottom:10px; line-height:1.3;}
+  .agitate-card p{font-size:15px; color:#4b5566;}
+
+  /* ---------- solution / triple 10 ---------- */
+  .solution{background:var(--navy-deep); color:var(--paper-warm); position:relative;}
+  .triple10{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line-dark);
+    border:1px solid var(--line-dark); margin-top:44px;
+  }
+  .t10-card{background:var(--navy); padding:38px 26px; text-align:center;}
+  .t10-card .pct{font-family:var(--serif); font-size:46px; color:var(--gold-light); line-height:1;}
+  .t10-card .label{font-family:var(--mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; margin-top:12px; color:rgba(237,238,229,0.65);}
+  .t10-card p{font-size:14px; margin-top:12px; color:rgba(237,238,229,0.75);}
+  .territorial-note{
+    margin-top:40px; border-left:3px solid var(--gold); padding:20px 26px;
+    background:rgba(193,154,46,0.06); font-family:var(--serif); font-style:italic; font-size:19px;
+    color:var(--paper-warm); max-width:720px;
+  }
+
+  /* ---------- dossier / index ---------- */
+  .dossier{background:var(--paper);}
+  .dossier-frame{
+    border:1px solid var(--line); background:var(--paper-warm); box-shadow:var(--shadow);
+  }
+  .dossier-top{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:20px 30px; border-bottom:1px solid var(--line); font-family:var(--mono); font-size:12px;
+    letter-spacing:.08em; color:#5a6579; text-transform:uppercase;
+  }
+  .dossier-top .stampish{color:var(--red); border:1px solid var(--red); padding:4px 10px; border-radius:3px; font-size:11px;}
+  .chapters{display:grid; grid-template-columns:1fr 1fr; }
+  .chapter{
+    display:flex; gap:18px; padding:22px 30px; border-bottom:1px solid var(--line);
+  }
+  .chapter:nth-child(odd){border-right:1px solid var(--line);}
+  .chapter .cnum{font-family:var(--mono); font-size:13px; color:var(--gold); flex-shrink:0; padding-top:2px;}
+  .chapter h4{font-family:var(--sans); font-weight:700; font-size:15px; color:var(--navy); margin-bottom:4px;}
+  .chapter p{font-size:13.5px; color:#5a6579;}
+
+  /* ---------- audience ---------- */
+  .audience-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:10px;}
+  .aud-card{
+    background:var(--paper-warm); border:1px solid var(--line); padding:30px 26px;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .aud-card:hover{transform:translateY(-4px); box-shadow:var(--shadow);}
+  .aud-card .icon{width:38px; height:38px; margin-bottom:18px;}
+  .aud-card h3{font-size:18px; margin-bottom:8px;}
+  .aud-card p{font-size:14.5px; color:#4b5566;}
+
+  /* ---------- numbers / cost table ---------- */
+  .numbers{background:var(--navy); color:var(--paper-warm);}
+  .num-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; margin-top:10px;}
+  table.costs{width:100%; border-collapse:collapse; font-size:14.5px;}
+  table.costs th{
+    text-align:left; font-family:var(--mono); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--gold-light); padding:10px 0; border-bottom:1px solid var(--line-dark);
+  }
+  table.costs td{padding:12px 0; border-bottom:1px solid rgba(237,238,229,0.08); color:rgba(237,238,229,0.88);}
+  table.costs td:last-child, table.costs th:last-child{text-align:right; font-family:var(--mono);}
+  .example-box{
+    border:1px solid rgba(224,200,119,0.3); background:rgba(193,154,46,0.06); padding:28px;
+    font-family:var(--mono); font-size:13.5px; line-height:2; color:var(--paper-warm);
+  }
+  .example-box .total{color:var(--gold-light); font-weight:600; border-top:1px dashed rgba(224,200,119,0.35); padding-top:10px; margin-top:6px;}
+
+  /* ---------- proof / errors ---------- */
+  .errors{background:var(--paper-warm); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .error-list{margin-top:16px;}
+  .error-item{display:flex; gap:20px; padding:24px 0; border-bottom:1px solid var(--line);}
+  .error-item:last-child{border-bottom:none;}
+  .error-item .x{
+    flex-shrink:0; width:30px; height:30px; border-radius:50%; background:rgba(166,58,46,0.1);
+    color:var(--red); display:flex; align-items:center; justify-content:center; font-weight:700; font-family:var(--serif);
+  }
+  .error-item h4{font-size:16px; margin-bottom:6px;}
+  .error-item p{font-size:14.5px; color:#4b5566;}
+
+  /* ---------- offer ---------- */
+  .offer{
+    background:linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 100%);
+    color:var(--paper-warm); text-align:center; position:relative; overflow:hidden;
+  }
+  .offer::before{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(700px 400px at 50% 0%, rgba(193,154,46,0.14), transparent 65%);
+    pointer-events:none;
+  }
+  .offer-card{
+    max-width:640px; margin:0 auto; position:relative; z-index:1;
+    border:1px solid rgba(224,200,119,0.35); background:rgba(16,35,60,0.6);
+    padding:56px 44px; box-shadow:var(--shadow);
+  }
+  .offer-card h2{color:#fff; font-size:clamp(26px,3.2vw,34px); margin-bottom:14px;}
+  .offer-card .desc{color:rgba(237,238,229,0.78); font-size:16px; margin-bottom:32px;}
+  .price-line{display:flex; align-items:baseline; justify-content:center; gap:14px; margin-bottom:8px;}
+  .price-old{font-family:var(--mono); font-size:16px; color:rgba(237,238,229,0.45); text-decoration:line-through;}
+  .price-new{font-family:var(--serif); font-size:52px; color:var(--gold-light); line-height:1;}
+  .price-cur{font-family:var(--mono); font-size:16px; color:var(--gold-light); vertical-align:top;}
+  .price-sub{font-family:var(--mono); font-size:12.5px; color:rgba(237,238,229,0.55); margin-bottom:34px;}
+  .offer-card .btn{width:100%; justify-content:center; padding:17px 24px; font-size:16.5px;}
+  .offer-includes{list-style:none; margin-top:30px; text-align:left; display:inline-block;}
+  .offer-includes li{
+    display:flex; gap:10px; align-items:flex-start; font-size:14.5px; padding:7px 0; color:rgba(237,238,229,0.85);
+  }
+  .offer-includes li::before{content:"✓"; color:var(--gold-light); font-weight:700;}
+  .secure-note{margin-top:22px; font-family:var(--mono); font-size:11.5px; color:rgba(237,238,229,0.45);}
+
+  /* ---------- faq ---------- */
+  .faq-item{border-bottom:1px solid var(--line); padding:24px 0;}
+  .faq-q{
+    display:flex; justify-content:space-between; align-items:center; cursor:pointer;
+    font-family:var(--serif); font-size:18px; color:var(--navy); gap:20px;
+  }
+  .faq-q .plus{font-family:var(--mono); font-size:20px; color:var(--gold); flex-shrink:0; transition:transform .25s ease;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-a p{padding-top:14px; font-size:15px; color:#4b5566; max-width:640px;}
+
+  /* ---------- disclaimer ---------- */
+  .disclaimer{background:var(--paper-warm); border-top:1px solid var(--line);}
+  .disclaimer p{font-size:13px; color:#6b7385; line-height:1.7;}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy-deep); color:rgba(237,238,229,0.5); padding:44px 0; font-size:13px;}
+  footer .foot-row{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  footer .brandmark{margin-bottom:0;}
+
+  /* ---------- sticky mobile cta ---------- */
+  .mobile-cta{
+    display:none; position:fixed; bottom:0; left:0; right:0; z-index:60;
+    background:var(--navy-deep); border-top:1px solid var(--line-dark); padding:12px 16px;
+    box-shadow:0 -10px 30px rgba(0,0,0,0.35);
+  }
+  .mobile-cta .btn{width:100%; justify-content:center;}
+
+  @media (max-width: 880px){
+    .hero-grid{grid-template-columns:1fr; gap:40px;}
+    .seal-wrap{order:-1; max-width:220px; margin:0 auto;}
+    .agitate-grid{grid-template-columns:1fr;}
+    .chapters{grid-template-columns:1fr;}
+    .chapter:nth-child(odd){border-right:none;}
+    .audience-grid{grid-template-columns:1fr;}
+    .num-grid{grid-template-columns:1fr; gap:36px;}
+    .triple10{grid-template-columns:1fr;}
+    section{padding:64px 0;}
+    .mobile-cta{display:block;}
+    body{padding-bottom:76px;}
+    .offer-card{padding:38px 22px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brandmark"><span class="dot"></span> PARAGUAI SEM FRONTEIRAS</div>
+    <a href="#oferta" class="btn btn-outline btn-small">Quero o guia</a>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Edição 2026 · Lei N° 6.984/2022 e reformas de 2024/2025</div>
+      <h1>Pague <em>0% de imposto</em> sobre sua renda estrangeira — morando a uma fronteira de distância do Brasil.</h1>
+      <p class="lede">O guia definitivo, passo a passo, para brasileiros que querem residência legal, empresa e residência fiscal no Paraguai — sem depender de achismo de grupo de Telegram ou promessas vazias de "consultor".</p>
+      <div class="hero-ctas">
+        <a href="#oferta" class="btn btn-gold">Quero o guia completo →</a>
+        <span class="hero-note">PDF · 16 capítulos + apêndices · acesso imediato</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><b>246 mil+</b><span>brasileiros já vivem no Paraguai</span></div>
+        <div class="stat"><b>+50%</b><span>de pedidos de residência em 2025</span></div>
+        <div class="stat"><b>Triple 10</b><span>IRE, IVA e IRP no máximo 10%</span></div>
+      </div>
+    </div>
+
+    <div class="seal-wrap">
+      <div class="seal">
+        <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="150" cy="150" r="146" fill="none" stroke="#e0c877" stroke-width="1.4" opacity="0.55"/>
+          <circle cx="150" cy="150" r="128" fill="none" stroke="#e0c877" stroke-width="1" opacity="0.35"/>
+          <g class="seal-ring-text">
+            <path id="circlePath" fill="none" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/>
+            <text font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="3.5" fill="#e0c877" opacity="0.85">
+              <textPath href="#circlePath" startOffset="0%">RESIDÊNCIA · TRIBUTAÇÃO · CIDADANIA · RESIDÊNCIA · TRIBUTAÇÃO · CIDADANIA ·</textPath>
+            </text>
+          </g>
+          <circle cx="150" cy="150" r="86" fill="#10233c" stroke="#c19a2e" stroke-width="1.2"/>
+          <text x="150" y="128" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#e0c877">GUIA</text>
+          <text x="150" y="158" text-anchor="middle" font-family="Fraunces, serif" font-size="34" font-weight="600" fill="#f4f4ec">PY</text>
+          <text x="150" y="182" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="2" fill="#e0c877" opacity="0.8">EDIÇÃO 2026</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="strip-track">
+    <span>RESIDÊNCIA TEMPORÁRIA MERCOSUL &nbsp;·&nbsp; RESIDÊNCIA PERMANENTE &nbsp;·&nbsp; RESIDÊNCIA FISCAL &nbsp;·&nbsp; ABERTURA DE EMPRESA S.R.L. &nbsp;·&nbsp; CONTA BANCÁRIA &nbsp;·&nbsp; DECLARAÇÃO DE SAÍDA DEFINITIVA (DSDP) &nbsp;·&nbsp; CHECKLISTS COMPLETOS &nbsp;·&nbsp;</span>
+    <span>RESIDÊNCIA TEMPORÁRIA MERCOSUL &nbsp;·&nbsp; RESIDÊNCIA PERMANENTE &nbsp;·&nbsp; RESIDÊNCIA FISCAL &nbsp;·&nbsp; ABERTURA DE EMPRESA S.R.L. &nbsp;·&nbsp; CONTA BANCÁRIA &nbsp;·&nbsp; DECLARAÇÃO DE SAÍDA DEFINITIVA (DSDP) &nbsp;·&nbsp; CHECKLISTS COMPLETOS &nbsp;·&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============ AGITATE ============ -->
+<section class="agitate">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">O problema</div>
+      <h2>Você já sabe que dá pra pagar menos imposto. O que falta é o mapa.</h2>
+      <p>A maioria das pessoas desiste no meio do caminho — não por falta de vontade, mas porque ninguém explica a burocracia de ponta a ponta, em português, com base na legislação atualizada.</p>
+    </div>
+    <div class="agitate-grid reveal">
+      <div class="agitate-card">
+        <span class="num">01</span>
+        <h3>Informação picada e desatualizada</h3>
+        <p>Vídeos de 5 minutos e posts soltos não mostram a Lei N° 6.984/2022, as reformas de 2024/2025 nem os detalhes que a DNM realmente exige.</p>
+      </div>
+      <div class="agitate-card">
+        <span class="num">02</span>
+        <h3>O erro que custa caro: só mudar de país</h3>
+        <p>Ter residência no Paraguai sem encerrar a residência fiscal no Brasil não tira você do radar da Receita Federal — e isso gera autuação anos depois.</p>
+      </div>
+      <div class="agitate-card">
+        <span class="num">03</span>
+        <h3>Medo de pagar advogado e continuar perdido</h3>
+        <p>Contratar assessoria sem entender o processo te deixa refém de terceiros — e sem saber se está pagando um preço justo pelo serviço.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOLUTION / TRIPLE 10 ============ -->
+<section class="solution">
+  <div class="wrap">
+    <div class="section-head on-dark reveal">
+      <div class="eyebrow">O sistema tributário paraguaio</div>
+      <h2>Território, não nacionalidade. É essa a diferença que muda tudo.</h2>
+      <p style="color:rgba(237,238,229,0.78);">"Só paga imposto no Paraguai quem ganha dinheiro no Paraguai" — princípio da territorialidade, Artigo 5° da Lei N° 125/1991. Freelas para o exterior, dividendos e aluguéis fora do país não entram na conta.</p>
+    </div>
+
+    <div class="triple10 reveal">
+      <div class="t10-card">
+        <div class="pct">10%</div>
+        <div class="label">IVA</div>
+        <p>Imposto sobre produtos e serviços — a alíquota padrão do país.</p>
+      </div>
+      <div class="t10-card">
+        <div class="pct">10%</div>
+        <div class="label">IRE</div>
+        <p>Imposto de renda empresarial, apenas sobre lucro de fonte paraguaia.</p>
+      </div>
+      <div class="t10-card">
+        <div class="pct">8–10%</div>
+        <div class="label">IRP</div>
+        <p>Imposto de renda pessoal, escalonado conforme a faixa de rendimento.</p>
+      </div>
+    </div>
+
+    <div class="territorial-note reveal">
+      "Renda de fonte estrangeira → 0% de IRE e 0% de IRP." O guia mostra exatamente como estruturar residência migratória + residência fiscal para usufruir disso de forma legal, com o passo a passo da Declaração de Saída Definitiva do Brasil.
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOSSIER / TABLE OF CONTENTS ============ -->
+<section class="dossier">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">O que está dentro do guia</div>
+      <h2>16 capítulos. Do "por que o Paraguai" até o dia em que você pega o carnet na mão.</h2>
+      <p>Nada de teoria solta — cada capítulo já vem com checklist, tabela de custos e o que fazer na prática.</p>
+    </div>
+
+    <div class="dossier-frame reveal">
+      <div class="dossier-top">
+        <span>Sumário completo — dossiê PY-2026</span>
+        <span class="stampish">16 CAP + APÊNDICES</span>
+      </div>
+      <div class="chapters">
+        <div class="chapter"><span class="cnum">01</span><div><h4>Por Que o Paraguai?</h4><p>Os 7 motivos do boom migratório e quem está indo.</p></div></div>
+        <div class="chapter"><span class="cnum">02</span><div><h4>Entendendo o Sistema Migratório</h4><p>A Lei N° 6.984/2022 e os 4 níveis: turista → cidadania.</p></div></div>
+        <div class="chapter"><span class="cnum">03</span><div><h4>Tipos de Residência</h4><p>Comparativo de prazo, custo e para quem é ideal.</p></div></div>
+        <div class="chapter"><span class="cnum">04</span><div><h4>Passo a Passo: Temporária Mercosul</h4><p>As 4 etapas, do Brasil até o carnet na mão.</p></div></div>
+        <div class="chapter"><span class="cnum">05</span><div><h4>Residência Permanente</h4><p>Quando pedir e o que você ganha com ela.</p></div></div>
+        <div class="chapter"><span class="cnum">06</span><div><h4>Residência Fiscal</h4><p>O passo mais ignorado — e mais crítico — do processo.</p></div></div>
+        <div class="chapter"><span class="cnum">07</span><div><h4>Sistema Tributário Paraguaio</h4><p>Os 3 pilares do "Triple 10" e a territorialidade.</p></div></div>
+        <div class="chapter"><span class="cnum">08</span><div><h4>Impostos Pessoa Física (IRP)</h4><p>Tabela de alíquotas 2026 e despesas dedutíveis.</p></div></div>
+        <div class="chapter"><span class="cnum">09</span><div><h4>Abrindo Empresa no Paraguai</h4><p>S.R.L., S.A., unipersonal — qual escolher e como.</p></div></div>
+        <div class="chapter"><span class="cnum">10</span><div><h4>Impostos para Empresa</h4><p>IRE, IVA, IDU e um exemplo real de carga tributária.</p></div></div>
+        <div class="chapter"><span class="cnum">11</span><div><h4>Conta Bancária no Paraguai</h4><p>Bancos locais, documentos e alternativas internacionais.</p></div></div>
+        <div class="chapter"><span class="cnum">12</span><div><h4>Custo de Vida e Infraestrutura</h4><p>Aluguel, alimentação, internet — cidade por cidade.</p></div></div>
+        <div class="chapter"><span class="cnum">13</span><div><h4>Checklists Completos</h4><p>4 checklists prontos: turismo, temporária, permanente, fiscal.</p></div></div>
+        <div class="chapter"><span class="cnum">14</span><div><h4>Custos e Taxas Detalhadas</h4><p>Orçamento real por perfil: pessoa física e empresa.</p></div></div>
+        <div class="chapter"><span class="cnum">15</span><div><h4>Erros Comuns e Como Evitá-los</h4><p>Os 4 erros que mais geram dor de cabeça e multa.</p></div></div>
+        <div class="chapter"><span class="cnum">16</span><div><h4>Próximos Passos</h4><p>Sua jornada em 5 fases, da decisão à consolidação.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUDIENCE ============ -->
+<section class="audience" style="background:var(--paper-warm); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Para quem é este guia</div>
+      <h2>Se sua renda vem de fora do Brasil, isso foi escrito para você.</h2>
+    </div>
+    <div class="audience-grid reveal">
+      <div class="aud-card">
+        <svg class="icon" viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="24" rx="1" stroke="#c19a2e" stroke-width="1.6"/><path d="M6 14h28" stroke="#c19a2e" stroke-width="1.6"/><circle cx="14" cy="20" r="2" fill="#c19a2e"/><path d="M20 19h9M20 23h9" stroke="#c19a2e" stroke-width="1.4"/></svg>
+        <h3>Nômades digitais</h3>
+        <p>Renda em dólar ou euro, clientes fora do Brasil, liberdade para morar onde quiser pagando o mínimo de imposto.</p>
+      </div>
+      <div class="aud-card">
+        <svg class="icon" viewBox="0 0 40 40" fill="none"><path d="M8 32V16l12-8 12 8v16" stroke="#c19a2e" stroke-width="1.6"/><path d="M16 32v-8h8v8" stroke="#c19a2e" stroke-width="1.6"/></svg>
+        <h3>Empreendedores e e-commerce</h3>
+        <p>Custo operacional muito menor, abertura de empresa em até 20 dias úteis e 0% de IRE sobre lucro estrangeiro.</p>
+      </div>
+      <div class="aud-card">
+        <svg class="icon" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="15" r="6" stroke="#c19a2e" stroke-width="1.6"/><path d="M8 33c0-7 5-11 12-11s12 4 12 11" stroke="#c19a2e" stroke-width="1.6"/></svg>
+        <h3>Profissionais liberais</h3>
+        <p>Dentistas, médicos, advogados e consultores que atendem clientes internacionais ou querem se estabelecer fora do Brasil.</p>
+      </div>
+      <div class="aud-card">
+        <svg class="icon" viewBox="0 0 40 40" fill="none"><path d="M20 6l4 8 9 1-6.5 6 1.5 9-8-4.5-8 4.5 1.5-9L7 15l9-1z" stroke="#c19a2e" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        <h3>Aposentados</h3>
+        <p>Custo de vida 30% a 50% menor que o Brasil, clima agradável e processo sem exigência de renda mínima.</p>
+      </div>
+      <div class="aud-card">
+        <svg class="icon" viewBox="0 0 40 40" fill="none"><rect x="5" y="18" width="30" height="14" stroke="#c19a2e" stroke-width="1.6"/><path d="M12 18v-4a8 8 0 0116 0v4" stroke="#c19a2e" stroke-width="1.6"/></svg>
+        <h3>Investidores e agro</h3>
+        <p>Terra abundante e barata, e o caminho SUACE para quem quer ir direto à residência permanente.</p>
+      </div>
+      <div class="aud-card">
+        <svg class="icon" viewBox="0 0 40 40" fill="none"><path d="M6 20c0-8 6-14 14-14s14 6 14 14-6 14-14 14" stroke="#c19a2e" stroke-width="1.6"/><path d="M20 34c-8 0-14-6-14-14" stroke="#c19a2e" stroke-width="1.6" stroke-dasharray="2 3"/></svg>
+        <h3>Quem quer diversificar</h3>
+        <p>Segunda residência, passaporte adicional e um plano B fora do Brasil — patrimônio protegido, decisões com mais liberdade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NUMBERS ============ -->
+<section class="numbers">
+  <div class="wrap">
+    <div class="section-head on-dark reveal">
+      <div class="eyebrow">Os números, sem letra miúda</div>
+      <h2>Quanto custa, na prática, sair do papel.</h2>
+    </div>
+    <div class="num-grid reveal">
+      <div>
+        <table class="costs">
+          <tr><th>Item</th><th>Custo estimado</th></tr>
+          <tr><td>Documentos brasileiros (apostila + tradução)</td><td>R$ 600 – 1.500</td></tr>
+          <tr><td>Taxa DNM</td><td>USD 200 – 350</td></tr>
+          <tr><td>Advogado / gestor migratório</td><td>USD 300 – 700</td></tr>
+          <tr><td>Passagem + hospedagem</td><td>R$ 1.000 – 3.000</td></tr>
+          <tr><td>Abertura de empresa S.R.L. (opcional)</td><td>USD 400 – 1.200</td></tr>
+          <tr><td>Aluguel 1 quarto, Assunção</td><td>USD 300 – 500 / mês</td></tr>
+        </table>
+      </div>
+      <div>
+        <div class="example-box">
+          <div>EXEMPLO — empresa faturando USD 100.000/ano</div>
+          <div>· Faturamento estrangeiro&nbsp;&nbsp;&nbsp;&nbsp;USD 100.000</div>
+          <div>· IRE sobre renda estrangeira&nbsp;&nbsp;USD 0</div>
+          <div>· IVA sobre exportação&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;USD 0 (isento)</div>
+          <div class="total">· Carga tributária efetiva&nbsp;&nbsp;&nbsp;0%</div>
+          <div style="margin-top:14px;">Ao distribuir lucro ao sócio:</div>
+          <div>· IDU (8%)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;USD 8.000</div>
+          <div class="total">· Carga total máxima&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ERRORS ============ -->
+<section class="errors">
+  <div class="wrap-narrow">
+    <div class="section-head reveal" style="margin-bottom:20px;">
+      <div class="eyebrow">O que o guia evita</div>
+      <h2>4 erros que mais custam caro pra quem tenta sozinho</h2>
+    </div>
+    <div class="error-list reveal">
+      <div class="error-item">
+        <div class="x">×</div>
+        <div><h4>Achar que só a residência migratória basta</h4><p>Sem encerrar a residência fiscal no Brasil, a Receita continua te tributando sobre renda mundial.</p></div>
+      </div>
+      <div class="error-item">
+        <div class="x">×</div>
+        <div><h4>Não fazer a Declaração de Saída Definitiva</h4><p>Erro gravíssimo — pode gerar autuação anos depois, com multas e juros elevados.</p></div>
+      </div>
+      <div class="error-item">
+        <div class="x">×</div>
+        <div><h4>Manter vínculos com o Brasil</h4><p>Imóvel de uso próprio, cônjuge que fica, empresa gerida daqui: tudo isso pode caracterizar residência fiscal no Brasil mesmo morando fora.</p></div>
+      </div>
+      <div class="error-item">
+        <div class="x">×</div>
+        <div><h4>Usar documentos vencidos ou sem apostila</h4><p>Motivo número um de atraso e custo extra no protocolo da DNM.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFER ============ -->
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="offer-card reveal">
+      <div class="eyebrow" style="justify-content:center;">Acesso imediato</div>
+      <h2>Paraguai Sem Fronteiras</h2>
+      <p class="desc">O guia completo, atualizado para 2026, com tudo que você precisa pra tirar o plano do papel — sem depender de achismo.</p>
+
+      <div class="price-line">
+        <span class="price-old">R$ 147</span>
+        <span class="price-new"><span class="price-cur">R$</span> 47</span>
+      </div>
+      <div class="price-sub">PAGAMENTO ÚNICO · SEM MENSALIDADE · ACESSO VITALÍCIO</div>
+
+      <!-- 🔴 SUBSTITUA O LINK ABAIXO PELO SEU LINK DE CHECKOUT REAL -->
+      <a href="https://pay.hotmart.com/B106278675G?bid=1783015701212" class="btn btn-gold" id="ctaMain">Quero garantir meu acesso agora →</a>
+
+      <ul class="offer-includes">
+        <li>E-book completo em PDF — 16 capítulos + apêndices</li>
+        <li>4 checklists prontos para imprimir (turismo, temporária, permanente, fiscal)</li>
+        <li>Tabelas de alíquotas atualizadas 2026 (IRP, IRE, IVA, IDU)</li>
+        <li>Passo a passo da Declaração de Saída Definitiva (DSDP)</li>
+        <li>Glossário completo de termos (DNM, SET, RUC e mais)</li>
+      </ul>
+
+      <div class="secure-note">Compra processada em ambiente seguro · acesso enviado por e-mail após a confirmação</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="wrap-narrow">
+    <div class="section-head reveal">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Antes de decidir, tire suas dúvidas</h2>
+    </div>
+    <div class="reveal">
+      <div class="faq-item">
+        <div class="faq-q"><span>Preciso já ter dinheiro guardado pra imigrar?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Desde 2022 não existe mais exigência de renda mínima para a residência temporária Mercosul. O guia detalha os custos reais de cada etapa no Capítulo 14, pra você planejar com números, não com achismo.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>O guia substitui um advogado?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Não. O guia é o mapa que te dá clareza total do processo, dos documentos e dos prazos — mas orientação jurídica individualizada continua sendo recomendada para o seu caso específico, como o próprio material deixa claro.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>Funciona pra quem já tem empresa no Brasil?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Sim. O Capítulo 9 explica os tipos de empresa no Paraguai (S.R.L., S.A., unipersonal) e como estruturar a operação para clientes estrangeiros.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>Em quanto tempo recebo o material?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Acesso imediato após a confirmação do pagamento, direto no seu e-mail.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>As informações estão atualizadas?</span><span class="plus">+</span></div>
+        <div class="faq-a"><p>Sim — edição 2026, com base na Lei N° 6.984/2022 e nas reformas de 2024/2025. Leis podem mudar, então o guia recomenda sempre confirmar com um profissional habilitado antes de decisões finais.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISCLAIMER ============ -->
+<section class="disclaimer">
+  <div class="wrap-narrow reveal">
+    <p><strong>Aviso legal:</strong> este e-book tem fins exclusivamente informativos e educacionais. As informações aqui contidas não constituem assessoria jurídica, contábil ou fiscal. Recomenda-se sempre contratar um advogado e/ou contador habilitado no Paraguai para o seu caso específico. Leis e regulamentos podem ser alterados sem aviso prévio.</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap foot-row">
+    <div class="brandmark"><span class="dot"></span> PARAGUAI SEM FRONTEIRAS — EDIÇÃO 2026</div>
+    <div>© 2026 · Todos os direitos reservados</div>
+  </div>
+</footer>
+
+<!-- ============ STICKY MOBILE CTA ============ -->
+<div class="mobile-cta">
+  <a href="https://pay.hotmart.com/B106278675G?bid=1783015701212" class="btn btn-gold">Quero o guia por R$ 47 →</a>
+</div>
+
+<script>
+  // scroll reveal
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  els.forEach(el=>io.observe(el));
+
+  // faq accordion
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', ()=>{
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(o=>{
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+</body>
+</html>
